@@ -1,7 +1,7 @@
 {
   "hackerrank": {
-    "solved": 27,
-    "easy": 20,
+    "solved": 28,
+    "easy": 21,
     "medium": 4,
     "hard": 3,
     "unknown": 0,
@@ -167,6 +167,12 @@
         "category": "easy",
         "language": "Python 3",
         "date": "2026-11-29T03:05:34.677Z"
+      },
+      "designer-door-mat": {
+        "difficulty": "Easy",
+        "category": "easy",
+        "language": "Python 3",
+        "date": "2026-11-29T03:10:10.322Z"
       }
     }
   }
