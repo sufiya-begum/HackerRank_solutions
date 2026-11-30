@@ -1,7 +1,7 @@
 {
   "hackerrank": {
-    "solved": 30,
-    "easy": 23,
+    "solved": 31,
+    "easy": 24,
     "medium": 4,
     "hard": 3,
     "unknown": 0,
@@ -185,6 +185,12 @@
         "category": "easy",
         "language": "Python 3",
         "date": "2026-11-29T03:21:44.886Z"
+      },
+      "capitalize": {
+        "difficulty": "Easy",
+        "category": "easy",
+        "language": "Python 3",
+        "date": "2026-11-30T15:20:16.535Z"
       }
     }
   }
