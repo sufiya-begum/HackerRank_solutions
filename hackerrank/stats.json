@@ -1,8 +1,8 @@
 {
   "hackerrank": {
-    "solved": 31,
+    "solved": 32,
     "easy": 24,
-    "medium": 4,
+    "medium": 5,
     "hard": 3,
     "unknown": 0,
     "shas": {
@@ -191,6 +191,12 @@
         "category": "easy",
         "language": "Python 3",
         "date": "2026-11-30T15:20:16.535Z"
+      },
+      "the-minion-game": {
+        "difficulty": "Medium",
+        "category": "medium",
+        "language": "Python 3",
+        "date": "2026-11-30T15:24:50.242Z"
       }
     }
   }
