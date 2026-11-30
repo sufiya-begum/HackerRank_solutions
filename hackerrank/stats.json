@@ -1,8 +1,8 @@
 {
   "hackerrank": {
-    "solved": 32,
+    "solved": 33,
     "easy": 24,
-    "medium": 5,
+    "medium": 6,
     "hard": 3,
     "unknown": 0,
     "shas": {
@@ -197,6 +197,12 @@
         "category": "medium",
         "language": "Python 3",
         "date": "2026-11-30T15:24:50.242Z"
+      },
+      "merge-the-tools": {
+        "difficulty": "Medium",
+        "category": "medium",
+        "language": "Python 3",
+        "date": "2026-11-30T15:27:28.015Z"
       }
     }
   }
