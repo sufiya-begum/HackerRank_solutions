@@ -1,7 +1,7 @@
 {
   "hackerrank": {
-    "solved": 33,
-    "easy": 24,
+    "solved": 34,
+    "easy": 25,
     "medium": 6,
     "hard": 3,
     "unknown": 0,
@@ -203,6 +203,12 @@
         "category": "medium",
         "language": "Python 3",
         "date": "2026-11-30T15:27:28.015Z"
+      },
+      "itertools-product": {
+        "difficulty": "Easy",
+        "category": "easy",
+        "language": "Python 3",
+        "date": "2026-12-04T15:13:21.699Z"
       }
     }
   }
