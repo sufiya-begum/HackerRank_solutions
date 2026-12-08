@@ -88,4 +88,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0226-invert-binary-tree](https://github.com/sufiya-begum/HackerRank_solutions/tree/master/LeetCode/0226-invert-binary-tree) |
+## Array
+|  |
+| ------- |
+| [2342-minimum-average-difference](https://github.com/sufiya-begum/HackerRank_solutions/tree/master/LeetCode/2342-minimum-average-difference) |
+## Prefix Sum
+|  |
+| ------- |
+| [2342-minimum-average-difference](https://github.com/sufiya-begum/HackerRank_solutions/tree/master/LeetCode/2342-minimum-average-difference) |
 <!---LeetCode Topics End-->
