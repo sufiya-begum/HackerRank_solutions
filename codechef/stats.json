@@ -37,6 +37,15 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
+      "BOOKSHELF - BOOKSHELF": {
+        "category": "star1",
+        "date": "2026-11-25T14:49:11.327Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
       "CHANGEONE7 - CHANGEONE7": {
         "category": "star1",
         "date": "2026-10-14T14:42:31.393Z",
@@ -289,18 +298,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "BOOKSHELF - BOOKSHELF": {
+      "MUSEUMTICKET - MUSEUMTICKET": {
         "difficulty": "Beginner",
         "rating": null,
         "stars": "1★",
         "tier": "1★ Beginner Level",
         "category": "star1",
         "displayText": "Beginner",
-        "date": "2026-11-25T14:49:11.327Z"
+        "date": "2026-12-09T14:35:32.053Z"
       }
     },
-    "solved": 33,
-    "star1": 33,
+    "solved": 34,
+    "star1": 34,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
