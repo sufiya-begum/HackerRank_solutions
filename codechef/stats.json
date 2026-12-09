@@ -172,6 +172,15 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
+      "MARBLECOLL - MARBLECOLL": {
+        "category": "star1",
+        "date": "2026-12-09T14:36:20.985Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
       "MERGEEZ - MERGEEZ": {
         "category": "star1",
         "date": "2026-10-14T15:01:23.422Z",
@@ -307,18 +316,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "MARBLECOLL - MARBLECOLL": {
+      "CAKEQUEUE - CAKEQUEUE": {
         "difficulty": "Beginner",
         "rating": null,
         "stars": "1★",
         "tier": "1★ Beginner Level",
         "category": "star1",
         "displayText": "Beginner",
-        "date": "2026-12-09T14:36:20.985Z"
+        "date": "2026-12-09T14:42:03.608Z"
       }
     },
-    "solved": 35,
-    "star1": 35,
+    "solved": 36,
+    "star1": 36,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
