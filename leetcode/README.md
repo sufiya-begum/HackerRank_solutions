@@ -93,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2342-minimum-average-difference](https://github.com/sufiya-begum/HackerRank_solutions/tree/master/LeetCode/2342-minimum-average-difference) |
+| [2388-replace-elements-in-an-array](https://github.com/sufiya-begum/HackerRank_solutions/tree/master/LeetCode/2388-replace-elements-in-an-array) |
 | [2393-match-substring-after-replacement](https://github.com/sufiya-begum/HackerRank_solutions/tree/master/LeetCode/2393-match-substring-after-replacement) |
 ## Prefix Sum
 |  |
@@ -101,9 +102,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [2388-replace-elements-in-an-array](https://github.com/sufiya-begum/HackerRank_solutions/tree/master/LeetCode/2388-replace-elements-in-an-array) |
 | [2393-match-substring-after-replacement](https://github.com/sufiya-begum/HackerRank_solutions/tree/master/LeetCode/2393-match-substring-after-replacement) |
 ## String Matching
 |  |
 | ------- |
 | [2393-match-substring-after-replacement](https://github.com/sufiya-begum/HackerRank_solutions/tree/master/LeetCode/2393-match-substring-after-replacement) |
+## Simulation
+|  |
+| ------- |
+| [2388-replace-elements-in-an-array](https://github.com/sufiya-begum/HackerRank_solutions/tree/master/LeetCode/2388-replace-elements-in-an-array) |
 <!---LeetCode Topics End-->
