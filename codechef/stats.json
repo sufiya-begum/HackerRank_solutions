@@ -343,6 +343,15 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
+      "WHIPLASH - WHIPLASH": {
+        "category": "star1",
+        "date": "2026-12-16T14:53:12.265Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
       "WRSTP - WRSTP": {
         "category": "star1",
         "date": "2026-10-07T02:47:54.798Z",
@@ -352,18 +361,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "WHIPLASH - WHIPLASH": {
+      "SHOOTSTREAK - SHOOTSTREAK": {
         "difficulty": "Beginner",
         "rating": null,
         "stars": "1★",
         "tier": "1★ Beginner Level",
         "category": "star1",
         "displayText": "Beginner",
-        "date": "2026-12-16T14:53:12.265Z"
+        "date": "2026-12-23T14:45:40.296Z"
       }
     },
-    "solved": 40,
-    "star1": 40,
+    "solved": 41,
+    "star1": 41,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
