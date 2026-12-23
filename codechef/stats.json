@@ -316,6 +316,15 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
+      "SUMOFDIST - SUMOFDIST": {
+        "category": "star1",
+        "date": "2026-12-23T14:49:17.795Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
       "TYPWRL - TYPWRL": {
         "category": "star1",
         "date": "2026-10-07T02:34:40.864Z",
@@ -370,18 +379,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "SUMOFDIST - SUMOFDIST": {
+      "BROKENKEYS - BROKENKEYS": {
         "difficulty": "Beginner",
         "rating": null,
         "stars": "1★",
         "tier": "1★ Beginner Level",
         "category": "star1",
         "displayText": "Beginner",
-        "date": "2026-12-23T14:49:17.795Z"
+        "date": "2026-12-23T15:00:08.247Z"
       }
     },
-    "solved": 42,
-    "star1": 42,
+    "solved": 43,
+    "star1": 43,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
