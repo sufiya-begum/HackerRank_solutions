@@ -46,6 +46,15 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
+      "BONUSQ - BONUSQ": {
+        "category": "star1",
+        "date": "2026-12-30T14:50:00.663Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
       "BOOKSHELF - BOOKSHELF": {
         "category": "star1",
         "date": "2026-11-25T14:49:11.327Z",
@@ -397,18 +406,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "BONUSQ - BONUSQ": {
+      "ABSTWIN - ABSTWIN": {
         "difficulty": "Beginner",
         "rating": null,
         "stars": "1★",
         "tier": "1★ Beginner Level",
         "category": "star1",
         "displayText": "Beginner",
-        "date": "2026-12-30T14:50:00.663Z"
+        "date": "2026-12-30T14:56:13.808Z"
       }
     },
-    "solved": 45,
-    "star1": 45,
+    "solved": 46,
+    "star1": 46,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
