@@ -55,6 +55,15 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
+      "BROKENKEYS - BROKENKEYS": {
+        "category": "star1",
+        "date": "2026-12-23T15:00:08.247Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
       "CAKEQUEUE - CAKEQUEUE": {
         "category": "star1",
         "date": "2026-12-09T14:42:03.608Z",
@@ -379,18 +388,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "BROKENKEYS - BROKENKEYS": {
+      "DBLSCAN - DBLSCAN": {
         "difficulty": "Beginner",
         "rating": null,
         "stars": "1★",
         "tier": "1★ Beginner Level",
         "category": "star1",
         "displayText": "Beginner",
-        "date": "2026-12-23T15:00:08.247Z"
+        "date": "2026-12-30T14:47:36.277Z"
       }
     },
-    "solved": 43,
-    "star1": 43,
+    "solved": 44,
+    "star1": 44,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
